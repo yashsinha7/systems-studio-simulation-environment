@@ -50,3 +50,13 @@ The simulator remains a browser-local, independent-work environment. Saved work 
 ## Publish with GitHub Pages
 
 The standalone page is also at the repository root as `index.html`. To host it with GitHub Pages, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, and save. Once GitHub finishes publishing, the page URL is `https://yashsinha7.github.io/systems-studio-simulation-environment/`.
+
+
+## Pair activities
+
+The Systems Studio includes two student activities designed for pairs:
+
+1. **Platform Skills Check (15 minutes):** practice with the temperature-controlled fan example, change inputs, predict outputs, inspect simulation controls and board pins, and complete an eight-question check.
+2. **Tank Level and Overflow Design (30 minutes):** configure a level controller, PWM pump, and high-level alarm; test 35%, 75%, and 92% level readings; and explain one model limitation and a physical-system improvement.
+
+Open the **Pair activities** button in the Live I/O and waveform dock. The panel includes partner roles, step instructions, equations, acceptance tests, notes, and a scoring rubric. Projects remain in the student’s browser unless they are exported as JSON.
